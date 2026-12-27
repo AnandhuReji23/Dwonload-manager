@@ -1,0 +1,6 @@
+{
+  "name": "Turbo Download Manager",
+  "description": "High-speed native Android multi-threaded download manager supporting up to 32 segmented connections, dynamic allocation, Chrome Share & Open With integration, background foreground service, crash recovery, and integrated file manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
